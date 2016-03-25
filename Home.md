@@ -6,20 +6,17 @@ This wiki is intended to give overview of technologies and concept for the my-ho
 
 # Hardware
 
-## Raspberry Pi
-https://www.raspberrypi.org/
+## [Raspberry Pi](https://www.raspberrypi.org/)
 
 ![](https://www.raspberrypi.org/wp-content/uploads/2016/02/IMG_4090-500x334.jpg)
 
-## Aeotect Z-Stick
-http://aeotec.com/z-wave-usb-stick
+## [Aeotect Z-Stick](http://aeotec.com/z-wave-usb-stick)
 
 ![](http://ecx.images-amazon.com/images/I/51E3fL99uvL._SX522_.jpg)
 
-## Fibaro motion sensor
-http://www.fibaro.com/en/the-fibaro-system/motion-sensor
-
-![](http://www.fibaro.com/sites/all/themes/fibaro/images/motion-sensor/en/motion_sensor_manual.png)
+## Multi Sensors
+* [Fibaro motion sensor](http://www.fibaro.com/en/the-fibaro-system/motion-sensor)
+* [Aeotec multi sensor](http://aeotec.com/z-wave-sensor)
 
 # Software
 
